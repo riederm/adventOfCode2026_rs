@@ -12,7 +12,7 @@ const B: Color = 4;
 const V: Color = 5;
 const LEN: usize = 6;
 const PATTERN: [Color; LEN] = [R, O, Y, G, B, V];
-const PATTERN_str: &str = "roygbv";
+const PATTERN_STR: &str = "roygbv";
 
 type Matrix = [[Color; LEN]; LEN];
 
@@ -88,7 +88,7 @@ fn day02() -> usize {
         freq[key(from)] = 0;
 
         // find max distance which is still there
-        if let Some(to) = PATTERN_str
+        if let Some(to) = PATTERN_STR
             .chars()
             .filter(|c| freq[key(*c)] > 0)
             .max_by_key(|color| distance.get_distance(from, *color))
