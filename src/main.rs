@@ -8,6 +8,9 @@ mod day03;
 mod day04;
 #[allow(dead_code)]
 mod day05;
+#[allow(dead_code)]
+mod day06;
+
 
 
 
