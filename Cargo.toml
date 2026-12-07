@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 iter_tools = "0.50.0"
+multimap = "0.10.1"
